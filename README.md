@@ -28,7 +28,7 @@
 
 CMR (Continuous Materialization Runtime) is a separate product from DSG ONE. It runs tasks in your own Workroom and lets you reopen saved results.
 
-**[Try the web app](https://cmr-beta.t-dealer01665174.chatgpt.site/)** · **[Download Python CLI](https://cmr-beta.t-dealer01665174.chatgpt.site/cmr-trial.py)** · **[AI Lounge product](https://ai.lounge.ai/member-products/cmr-spacetime-beta)**
+**[Try the web app](https://dsg-cmr-agent-production.amplify.app/)** · **[Download Python CLI](https://dsg-cmr-agent-production.amplify.app/cmr-trial.py)** · **[AI Lounge product](https://ai.lounge.ai/member-products/cmr-spacetime-beta)**
 
 <a href="https://ai.lounge.ai/member-products/cmr-spacetime-beta#reviews" target="_blank" rel="noopener"><img src="https://ai.lounge.ai/api/review-badge/product/cmr-spacetime-beta" alt="CMR Spacetime Beta reviews on AI Lounge" height="54" /></a>
 
