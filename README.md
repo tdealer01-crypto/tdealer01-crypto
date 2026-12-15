@@ -24,6 +24,18 @@
 
 ---
 
+### Try CMR Spacetime Beta
+
+CMR (Continuous Materialization Runtime) is a separate product from DSG ONE. It runs tasks in your own Workroom and lets you reopen saved results.
+
+**[Try the web app](https://cmr-beta.t-dealer01665174.chatgpt.site/)** · **[Download Python CLI](https://cmr-beta.t-dealer01665174.chatgpt.site/cmr-trial.py)** · **[AI Lounge product](https://ai.lounge.ai/member-products/cmr-spacetime-beta)**
+
+Sign in with Google, create a Workroom, and run a goal. Reopen the same job to view its result and checkpoint. The Trial uses the V28 core, with a separate Workroom per account and a limit of 20 AI calls over 7 days.
+
+**Verified 15 Dec 2026:** Google sign-in, a live web job, and readback of that same job passed. CLI download and local tool listing passed; live CLI sign-in and readback have not yet been verified.
+
+---
+
 ### Start here — DSG ONE
 
 DSG ONE separates **AI planning**, **authorized execution**, and **verifiable evidence**. Choose the path that matches your goal:
