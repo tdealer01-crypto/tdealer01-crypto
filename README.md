@@ -34,13 +34,12 @@
 
 </div>
 
-**โค้ดอยู่ในพิกเซล PNG** โหลดต้นฉบับแล้วกู้ ZIP ออกมาได้ ข้างในมีตัวกู้ไฟล์ ตัวตรวจลายเซ็น ตัวเลือกคำสั่ง ระบบเก็บงานเดิม และชุดทดสอบออฟไลน์
-
-**Governed Execution · Deterministic Replay · Evidence Verification.** บล็อกงานที่ไม่ได้รับอนุญาตก่อนลงมือ เปิด Job ID และผลเดิมโดยไม่รันซ้ำ และตรวจ SHA‑256 กับลายเซ็นของชุดซอร์ส เก็บผลข้ามโปรเซสด้วย SQLite และเก็บซอร์สอ้างอิงด้วย DOI
-
-**สายงานแยก:** Z3/SMT‑LIB 2, AIMO, QUBO และ Ising ไม่ใช่ solver ที่อยู่ใน PNG R9 นี้
-
-**จุดขาย:** เปิดผลเดิมด้วย Job ID เดิมโดยไม่รันซ้ำ · กู้ไฟล์ตรงต้นฉบับ 13 ไฟล์ · ใช้เชิงพาณิชย์ต้องขออนุญาตเป็นลายลักษณ์อักษร
+| English | ไทย |
+| --- | --- |
+| **Source code inside an original PNG.** Recover the ZIP from its pixels and verify the source bytes. | **โค้ดอยู่ใน PNG ต้นฉบับ** กู้ ZIP จากพิกเซลแล้วตรวจว่าไฟล์ตรงต้นฉบับ |
+| **Governed execution and deterministic replay.** Block unsupported jobs before they run, save evidence, and reopen the same Job ID without re-execution. | **บล็อกก่อนรันและเปิดผลเดิมได้** บล็อกงานที่ไม่รองรับ เก็บหลักฐาน แล้วเปิด Job ID เดิมโดยไม่รันซ้ำ |
+| **Verified offline:** 13 recovered files and 7/7 tests. Z3/SMT‑LIB 2, AIMO, QUBO, and Ising are outside this PNG. | **ผลตรวจออฟไลน์:** กู้ได้ 13 ไฟล์ เทสต์ผ่าน 7/7 ส่วน Z3/SMT‑LIB 2, AIMO, QUBO และ Ising ไม่ได้อยู่ใน PNG นี้ |
+| **Commercial use requires prior written permission.** | **ใช้เชิงพาณิชย์ต้องขออนุญาตเป็นลายลักษณ์อักษรก่อน** |
 
 ---
 
