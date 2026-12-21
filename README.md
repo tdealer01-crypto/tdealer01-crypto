@@ -28,7 +28,7 @@
 
 <div align="center">
 
-<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/artifacts/CMR-BYBY-R9-OFFICIAL-MASTER.png"><img src="https://raw.githubusercontent.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/main/artifacts/CMR-BYBY-R9-OFFICIAL-MASTER.png" alt="CMR BYBY R9 original source-capsule PNG" width="180" height="180"><br><strong>Download the original CMR R9 PNG · ดาวน์โหลด PNG ต้นฉบับ</strong></a>
+<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/artifacts/CMR-BYBY-R9-AGENT-READY.png"><img src="https://raw.githubusercontent.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/main/artifacts/CMR-BYBY-R9-AGENT-READY.png" alt="CMR BYBY R9 runnable PNG with embedded guide" width="180" height="180"><br><strong>Download the R9 PNG with build guide · โหลด PNG พร้อมคู่มือประกอบ</strong></a>
 
 </div>
 
@@ -38,6 +38,19 @@
 | **Governed execution and deterministic replay.** Block unsupported jobs before they run, save evidence, and reopen the same Job ID without re-execution. | **บล็อกก่อนรันและเปิดผลเดิมได้** บล็อกงานที่ไม่รองรับ เก็บหลักฐาน แล้วเปิด Job ID เดิมโดยไม่รันซ้ำ |
 | **Verified offline:** 13 recovered files and 7/7 tests. Z3/SMT‑LIB 2, AIMO, QUBO, and Ising are outside this PNG. | **ผลตรวจออฟไลน์:** กู้ได้ 13 ไฟล์ เทสต์ผ่าน 7/7 ส่วน Z3/SMT‑LIB 2, AIMO, QUBO และ Ising ไม่ได้อยู่ใน PNG นี้ |
 | **Commercial use requires prior written permission.** | **ใช้เชิงพาณิชย์ต้องขออนุญาตเป็นลายลักษณ์อักษรก่อน** |
+
+**[วิธีประกอบ สร้าง และรัน · Build and run guide](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime#assemble-and-run-from-the-png--ประกอบและรันจาก-png)**
+
+#### Other runnable CMR PNGs · รูป CMR ที่ประกอบได้อีก 4 ชุด
+
+Click each image to download the exact original PNG, not a screenshot. / กดรูปเพื่อโหลด PNG ต้นฉบับของแต่ละฟังก์ชัน ไม่ใช่ภาพแคปหรือรูปปก
+
+<table>
+<tr><td align="center"><a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-Z3-SMT2-R2.png"><img src="https://raw.githubusercontent.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/main/catalog/CMR-CAP-Z3-SMT2-R2.png" alt="Z3 / SMT-LIB 2 runnable original PNG" width="240"><br><strong>Z3 / SMT-LIB 2 · Download PNG</strong></a></td><td align="center"><a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-AIMO-SHARD-R2.png"><img src="https://raw.githubusercontent.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/main/catalog/CMR-CAP-AIMO-SHARD-R2.png" alt="AIMO Shard runnable original PNG" width="240"><br><strong>AIMO Shard · Download PNG</strong></a></td></tr>
+<tr><td align="center"><a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-QUBO-R2.png"><img src="https://raw.githubusercontent.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/main/catalog/CMR-CAP-QUBO-R2.png" alt="QUBO runnable original PNG" width="240"><br><strong>QUBO · Download PNG</strong></a></td><td align="center"><a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-ISING-R2.png"><img src="https://raw.githubusercontent.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/main/catalog/CMR-CAP-ISING-R2.png" alt="Ising runnable original PNG" width="240"><br><strong>Ising · Download PNG</strong></a></td></tr>
+</table>
+
+[Offline requirements and test results · วิธีรันและผลตรวจของแต่ละชุด](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/tree/main/catalog)
 
 ---
 
