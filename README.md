@@ -26,15 +26,17 @@
 
 ### Featured project · CMR BYBY R9
 
-**Pack. Verify. Replay.** Recover source bytes from a PNG, check the artifact, and reopen the same local job after restarting without running it again. CMR BYBY is separate from DSG ONE and from the hosted CMR trial below.
+<div align="center">
 
-**Inside the ZIP:** [SQLite job runtime](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/runtime.py) · [Goal router](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/agent.py) · [PNG recovery](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/recover.py) · [Signature verifier](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/verify_master.py) · [Runtime tests](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/test_runtime.py) · [Goal-router tests](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/test_agent.py) · [All 18 files](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime#complete-file-list-18-files)
+<img src="https://raw.githubusercontent.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/main/docs/cmr-r9-banner.svg" alt="CMR BYBY R9 — Pack. Verify. Replay." width="960">
 
-[![DOI: 10.5281/zenodo.25504468](https://zenodo.org/badge/DOI/10.5281/zenodo.25504468.svg)](https://doi.org/10.5281/zenodo.25504468)
+<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/artifacts/CMR-BYBY-R9-OFFICIAL-MASTER.png"><img src="https://raw.githubusercontent.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/main/artifacts/CMR-BYBY-R9-OFFICIAL-MASTER.png" alt="CMR BYBY R9 original source-capsule PNG" width="180" height="180"><br><strong>Download the original CMR R9 PNG · ดาวน์โหลด PNG ต้นฉบับ</strong></a>
 
-**[Explore the project →](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime)** · **[Download the R9 PNG →](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/artifacts/CMR-BYBY-R9-OFFICIAL-MASTER.png)** · [Recover the source](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime#recover-the-source-from-png) · [License](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/LICENSE.txt)
+</div>
 
-Offline verification: **7/7 tests passed**. This is a source snapshot, not a production certification. Commercial use requires prior written permission.
+**โค้ดอยู่ในพิกเซล PNG** โหลดต้นฉบับแล้วกู้ ZIP ออกมาได้ ข้างในมีตัวกู้ไฟล์ ตัวตรวจลายเซ็น ตัวเลือกคำสั่ง ระบบเก็บงานเดิม และชุดทดสอบออฟไลน์
+
+**จุดขาย:** เปิดผลเดิมด้วย Job ID เดิมโดยไม่รันซ้ำ · กู้ไฟล์ตรงต้นฉบับ 13 ไฟล์ · ใช้เชิงพาณิชย์ต้องขออนุญาตเป็นลายลักษณ์อักษร
 
 ---
 
