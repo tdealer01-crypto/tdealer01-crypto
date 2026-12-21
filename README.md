@@ -28,7 +28,7 @@
 
 **Pack. Verify. Replay.** Recover source bytes from a PNG, check the artifact, and reopen the same local job after restarting without running it again. CMR BYBY is separate from DSG ONE and from the hosted CMR trial below.
 
-**Inside the ZIP:** [SQLite job runtime](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/runtime.py) · [Goal router](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/agent.py) · [PNG recovery](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/recover.py) · [Signature verifier](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/verify_master.py) · [Offline tests](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/test_runtime.py)
+**Inside the ZIP:** [SQLite job runtime](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/runtime.py) · [Goal router](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/agent.py) · [PNG recovery](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/recover.py) · [Signature verifier](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/verify_master.py) · [Runtime tests](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/test_runtime.py) · [Goal-router tests](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/source/test_agent.py) · [All 18 files](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime#complete-file-list-18-files)
 
 [![DOI: 10.5281/zenodo.25504468](https://zenodo.org/badge/DOI/10.5281/zenodo.25504468.svg)](https://doi.org/10.5281/zenodo.25504468)
 
