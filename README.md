@@ -24,6 +24,18 @@
 
 ---
 
+### Featured project · CMR BYBY R9
+
+**Pack. Verify. Replay.** An offline-first Python prototype for recovering source from a PNG capsule, verifying the package, and reopening a recorded local job. CMR BYBY is separate from DSG ONE and from the hosted CMR trial below.
+
+[![DOI: 10.5281/zenodo.25504468](https://zenodo.org/badge/DOI/10.5281/zenodo.25504468.svg)](https://doi.org/10.5281/zenodo.25504468)
+
+**[Explore the project →](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime)** · **[Download the source ZIP →](https://zenodo.org/records/25504468/files/CMR-BYBY-R9-Zenodo-Source.zip?download=1)** · [License](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/LICENSE.txt)
+
+Offline verification: **7/7 tests passed**. This is a source snapshot, not a production certification. Commercial use requires prior written permission.
+
+---
+
 ### Try CMR Spacetime Beta
 
 CMR (Continuous Materialization Runtime) is a separate product from DSG ONE. It runs tasks in your own Workroom and lets you reopen saved results.
