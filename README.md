@@ -28,15 +28,13 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/main/docs/cmr-r9-banner.svg" alt="CMR BYBY R9 — Pack. Verify. Replay." width="960">
-
 <a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/artifacts/CMR-BYBY-R9-OFFICIAL-MASTER.png"><img src="https://raw.githubusercontent.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/main/artifacts/CMR-BYBY-R9-OFFICIAL-MASTER.png" alt="CMR BYBY R9 original source-capsule PNG" width="180" height="180"><br><strong>Download the original CMR R9 PNG · ดาวน์โหลด PNG ต้นฉบับ</strong></a>
 
 </div>
 
 | English | ไทย |
 | --- | --- |
-| **Source code inside an original PNG.** Recover the ZIP from its pixels and verify the source bytes. | **โค้ดอยู่ใน PNG ต้นฉบับ** กู้ ZIP จากพิกเซลแล้วตรวจว่าไฟล์ตรงต้นฉบับ |
+| **Share the image. Recover the code. Verify the bytes.** The original PNG carries the source. | **แชร์รูปเดียว กู้ซอร์สได้ ตรวจได้ว่าตรงต้นฉบับ** โค้ดอยู่ใน PNG ต้นฉบับ |
 | **Governed execution and deterministic replay.** Block unsupported jobs before they run, save evidence, and reopen the same Job ID without re-execution. | **บล็อกก่อนรันและเปิดผลเดิมได้** บล็อกงานที่ไม่รองรับ เก็บหลักฐาน แล้วเปิด Job ID เดิมโดยไม่รันซ้ำ |
 | **Verified offline:** 13 recovered files and 7/7 tests. Z3/SMT‑LIB 2, AIMO, QUBO, and Ising are outside this PNG. | **ผลตรวจออฟไลน์:** กู้ได้ 13 ไฟล์ เทสต์ผ่าน 7/7 ส่วน Z3/SMT‑LIB 2, AIMO, QUBO และ Ising ไม่ได้อยู่ใน PNG นี้ |
 | **Commercial use requires prior written permission.** | **ใช้เชิงพาณิชย์ต้องขออนุญาตเป็นลายลักษณ์อักษรก่อน** |
