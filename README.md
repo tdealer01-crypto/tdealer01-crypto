@@ -32,7 +32,7 @@
 
 [![DOI: 10.5281/zenodo.25504468](https://zenodo.org/badge/DOI/10.5281/zenodo.25504468.svg)](https://doi.org/10.5281/zenodo.25504468)
 
-**[Explore the project →](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime)** · **[Download the source ZIP →](https://zenodo.org/records/25504468/files/CMR-BYBY-R9-Zenodo-Source.zip?download=1)** · [License](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/LICENSE.txt)
+**[Explore the project →](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime)** · **[Download the R9 PNG →](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/artifacts/CMR-BYBY-R9-OFFICIAL-MASTER.png)** · [Recover the source](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime#recover-the-source-from-png) · [License](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/main/LICENSE.txt)
 
 Offline verification: **7/7 tests passed**. This is a source snapshot, not a production certification. Commercial use requires prior written permission.
 
