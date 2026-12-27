@@ -4,7 +4,7 @@
 
 I build governed AI execution boundaries: models plan, policy authorizes, providers execute, and evidence records what happened.
 
-[DSG ONE](https://dsg.pics) · [CMR commercial pilot / independent node intake](https://neon-precog-z4hjqc8.shipstatic.com/) · [Evidence & Truth Boundary](EVIDENCE.md)
+[DSG ONE](https://dsg.pics) · [CMR commercial pilot / independent node intake](https://mystic-zone-rr4q29t.shipstatic.com/) · [Evidence & Truth Boundary](EVIDENCE.md)
 
 ## 1. CMR — Less context. Full evidence. Verifiable replay.
 
@@ -12,7 +12,7 @@ A separate, local-first computation and evidence-replay toolkit for AI agent wor
 
 **27 Dec 2026 — measured research results:** R4 compact-response prototype **1,081 → 197 payload tokens (81.78% fewer)**; **3,499,200** synthetic CPU values, zero errors; **0.187 ms** same-job receipt retrieval, zero new kernel calls.
 
-[Run the public challenge](https://neon-precog-z4hjqc8.shipstatic.com/) · [Benchmark JSON](https://neon-precog-z4hjqc8.shipstatic.com/evidence.json) · [Original proof PNG](https://neon-precog-z4hjqc8.shipstatic.com/cmr-proof-card.png) · [R9/SDK and solver capsules](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime)
+[Run the public challenge](https://mystic-zone-rr4q29t.shipstatic.com/) · [Benchmark JSON](https://mystic-zone-rr4q29t.shipstatic.com/evidence.json) · [Original proof PNG](https://mystic-zone-rr4q29t.shipstatic.com/cmr-proof-card.png) · [R9/SDK and solver capsules](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime)
 
 ## 2. DSG ONE — Quickstart
 
@@ -37,6 +37,6 @@ with:
 
 **Truth Boundary:** the CMR token result is an offline prototype, not API billing savings; replay is not GPU acceleration. DSG ONE readiness and dated owner-attested deployments are not full production E2E. [Claim matrix, reproducible checks, pending E2E and release history](EVIDENCE.md) · [Zenodo archive DOI](https://doi.org/10.5281/zenodo.23796173).
 
-**Pilot partners:** [Request a scoped CMR evaluation](https://neon-precog-z4hjqc8.shipstatic.com/) or contact [t.dealer01@dsg.pics](mailto:t.dealer01@dsg.pics). Commercial use of CMR research packages requires written permission.
+**Pilot partners:** [Request a scoped CMR evaluation](https://mystic-zone-rr4q29t.shipstatic.com/) or contact [t.dealer01@gmail.com](mailto:t.dealer01@gmail.com). Commercial use of CMR research packages requires written permission.
 
 <sub>Thailand · Evidence before claims · [Support open-source maintenance](https://github.com/sponsors/tdealer01-crypto)</sub>
