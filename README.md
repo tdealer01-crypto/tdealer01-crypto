@@ -7,6 +7,8 @@
   <p>Building the execution boundary for AI agents that need to act on real systems — with authorization, policy, human approval, and verifiable evidence.</p>
 
   <p>
+    <a href="https://neon-precog-z4hjqc8.shipstatic.com/"><strong>CMR Pilot &amp; Live Evidence ↗</strong></a>
+    &nbsp;·&nbsp;
     <a href="https://dsg.pics"><strong>Explore DSG ONE ↗</strong></a>
     &nbsp;·&nbsp;
     <a href="https://dsg-3.gitbook.io/dsg-docs/dsg-docs/dsg-one-canonical-7-docs/verification/android13-native-production-evidence-2026-11-03"><strong>Production Evidence ↗</strong></a>
@@ -21,6 +23,34 @@
     <img alt="AWS target architecture" src="https://img.shields.io/badge/RUNTIME%20TARGET-AWS-8fb4fa?style=flat-square&amp;labelColor=10162d" />
   </p>
 </div>
+
+---
+
+<!-- CMR_PILOT_START -->
+### CMR — Commercial Pilot & independent node participation
+
+**Less context. Full evidence. Verifiable replay.**
+
+<div align="center">
+  <a href="https://neon-precog-z4hjqc8.shipstatic.com/"><img src="https://neon-precog-z4hjqc8.shipstatic.com/cmr-proof-card.png" alt="CMR research proof card: 81.78% fewer R4 response tokens in tokenizer test; 3,499,200 CPU values; 0.187 ms same-job replay" width="100%" /></a>
+</div>
+
+**[Try the live evidence challenge / Request a CMR Pilot or Node](https://neon-precog-z4hjqc8.shipstatic.com/)** · **[Download the original proof PNG](https://neon-precog-z4hjqc8.shipstatic.com/cmr-proof-card.png)** · **[Machine-readable benchmark evidence](https://neon-precog-z4hjqc8.shipstatic.com/evidence.json)**
+
+CMR is a local-first computation and evidence-replay toolkit for AI agent workloads. We are inviting potential customer teams and independent node operators to scope one repeatable workflow, agree on the baseline and acceptance criteria, and measure its results.
+
+| Measured public research benchmark · 27 Dec 2026 ICT | Result |
+| --- | --- |
+| R4 compact-response prototype (GPT-4o/GPT-4.1 tokenizer) | **1,081 → 197 payload tokens (81.78% fewer)** |
+| R4 CPU calculation (synthetic fixture) | **3,499,200 values; zero errors** |
+| Same-job R4 receipt retrieval | **0.187 ms; zero new kernel calls** |
+| Five public PNG capsule originals | **5/5 byte-identical to GitHub; 58/58 manifest checks** |
+
+**Scope:** compact response is an independently measured prototype, not the current default public SDK response; token counts are not live API billing reductions. Receipt replay is not hardware acceleration. GPU, live cross-node throughput, customer production E2E and security certification are not established by these measurements. The source of the private runtime, credentials, and configuration are not distributed. Public research packages have their own noncommercial license and commercial use requires written permission.
+
+ภาษาไทย: ทดลองตรวจหลักฐาน CMR จากหน้าเว็บได้ทันที พร้อมสมัคร Pilot เชิงพาณิชย์และร่วมขยายโหนดอิสระ เปรียบเทียบผลกับงานจริงของคุณ โดยตกลงขอบเขตและเกณฑ์ความสำเร็จก่อนเริ่มงาน
+
+<!-- CMR_PILOT_END -->
 
 ---
 
