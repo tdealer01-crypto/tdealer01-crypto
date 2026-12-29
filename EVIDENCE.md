@@ -2,7 +2,20 @@
 
 **Profile review: 27 December 2026 (ICT).** This is an evidence index, not a new production deployment or a security certification. Each result is scoped to the date, fixture and source actually observed. DSG ONE and CMR are separate products.
 
-## Claim matrix
+## CMR latest evidence — 29 December 2026 (ICT)
+
+[Current product landing page](https://bright-sender-9ht6b93.shipstatic.com/) · [Public capability update](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/1f8053cb664963813c98229eaf0217b0e76075fc/evidence/CMR-PUBLIC-CAPABILITY-UPDATE-2026-12-29.md) · [Research DOI](https://doi.org/10.5281/zenodo.25732511)
+
+| Claim | Evidence grade | Scope |
+| --- | --- | --- |
+| R4 35,027 → 6,303 payload tokens (82.01% fewer), 30/30 exact replays | PUBLIC REPRODUCIBLE FIXTURE | [Cross-job evidence](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/0cef8baec1839636bf8b7f8a4603fcee6fba38ae/evidence/CMR-CROSS-JOB-BENCHMARK-2026-12-27.json); offline tokenizer, three synthetic jobs, not actual API billing |
+| QUBO, Ising, AIMO, Z3 7,881 → 1,725 (78.11%), 70/70 repeats | PUBLIC REPRODUCIBLE FIXTURE | [Multi-solver verification](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/db9868c390ee6a4d294df2eb9a94dd30f7bc7bbf/evidence/CMR-MULTI-SOLVER-TOKEN-PUBLIC-2026-12-28.md); Physics aggregate owner-attested separately; SMT2 input reference separate |
+| World State R3 Browser → Signed Receipt on Preview V12, process crash/resume | OWNER-RECORDED PREVIEW RESULT | 100 objects, 6 frames; 150 vs 600 calculations, 714.86 vs 1,216.13 ms total in one run. Not customer or production E2E; long-term signer identity and whole-host recovery not established. |
+| Web3 / Remote Commander / cost | OPEN | Local Dual-Chain 44/44 and 18 commitment checks only; same-checkpoint live dual-chain anchoring, remote machine E2E, actual AWS cost per Job and general customer isolation remain unverified. |
+
+The R3 figures come from the owner's public Master Blueprint R3 (pp. 22–23), not a new independent run by this documentation update. The following 27 December matrix is preserved as historical evidence, not the current release status. CMR is separate from DSG ONE.
+
+## Claim matrix — historical 27 December review
 
 | Claim | Evidence grade | How to inspect or reproduce |
 | --- | --- | --- |
